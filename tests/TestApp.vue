@@ -1,6 +1,6 @@
 <template>
     <div>
-      Wow
+      hello
     </div>
 </template>
 
